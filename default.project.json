@@ -1,0 +1,16 @@
+{
+	"name": "luau-fft",
+	"globIgnorePaths": ["tests/run.luau", "tests/run_bench.luau"],
+	"tree": {
+		"$className": "DataModel",
+		"ReplicatedStorage": {
+			"fft": {"$path": "src/fft"},
+			"fft_tests": {"$path": "tests"}
+		},
+		"StarterPlayer": {
+			"StarterPlayerScripts": {
+				"tone": {"$path": "examples/tone.client.luau"}
+			}
+		}
+	}
+}
